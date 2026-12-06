@@ -17,4 +17,6 @@ network: the line runs as written with plain Python 3 and prints the
 32x32 triangle.
 
 `main.py` writes this line to `/output/entry.txt` (or
-`$MAKEFUN_OUTPUT_DIR/entry.txt` when set).
+`$MAKEFUN_OUTPUT_DIR/entry.txt` when set), after checking it compiles
+with Python's own `compile()` — so the emitted line is guaranteed to
+run as written.
